@@ -1,9 +1,15 @@
-import React from 'react';
+import React, { use } from 'react';
 
-const Country = () => {
+ const Country = ({CountryPromised}) => {
+    const CountriedData= use(CountryPromised);
+ const countris =CountriedData.countris
+ console.log(countris);
+ 
+ 
+    
     return (
         <div>
-            <h2>In the Country</h2>
+            <h2>In the Countrys.....</h2>
         </div>
     );
 };
